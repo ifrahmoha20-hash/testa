@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lagar och bestämmelser</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+
+            <nav>
+                <a href="index.html">startsida</a>
+                <a href="formulär.html">kunskapsformulär</a>
+            </nav>
+
+        </header>
+        <main>
+            <section>
+                <h2>Kunskapsformulär</h2>
+                <form action="index.html" method="post">
+                    <fieldset>
+                        <legend>personlig informationen</legend>
+                        <label for="username">för-och efternamn:</label><br>
+                        <input type="text" id="username" name="username" placeholder="adni"><br>
+                        <label for="email">epost:*</label><br>
+                        <input type="email" id="email" name="email" placeholder="din-epost@exempel.se" required><br>
+                        <label for="password">lösenord:</label><br>
+                        <input type="password" id="password" name="password" placeholder="ange lösenord"> <br>
+                        <label for="birthday">födelsedag:</label><br>
+                        <input type="date" id="birthday" name="birthday"><br>
+                    </fieldset>
+                    <br>
+                    <fieldset>
+                        <legend>kunskapsfrågor om HTML, CSS och internetlagar?</legend>
+                        <label for="frågor">hur ofta jobbar du med HTML/CSS?</label><br>
+                        <select name="frågor" id="frågor">
+                            <option value="alldrig">Alldrig</option>
+                            <option value="sällan">Sällan</option>
+                            <option value="ibland">Ibland</option>
+                            <option value="mycket">Mycket</option>
+                            <option value="alltid">Alltid</option>
+                        </select><br>
+                        <label>känner du till GDPR?</label><br>
+                        <label><input type="radio" name="gdpr" value="ja">ja</label>
+                        <label><input type="radio" name="gdpr" value="nej">nej</label><br>
+
+                        <label for="komentar">Vad vet du om internetlagar?</label><br>
+                        <textarea name="komentar" id="komentar" cols="40" rows="6"></textarea><br>
+
+                        <label><input type="checkbox" name="terms" id="terms">jag förstår och accepterar
+                            upphovsrättliga
+                            regler</label>
+                        <br>
+
+                    </fieldset>
+                    <br>
+
+                    <div class="sendbutton">
+                        <button type="submit">skicka</button>
+                    </div>
+                </form>
+            </section>
+        </main>
+        <footer>
+            <p>webbplats skapad av ifrah mohamud</p>
+        </footer>
+    </div>
+</body>
